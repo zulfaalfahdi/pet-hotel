@@ -7,4 +7,4 @@ urces or reading fridge data. |
   the floor. | 
 | Zulfa Inspector | Food inspector | Storage Blob Data Reader | Fridge (`$FRIDGE`) | Lets them read food in the fridge without adding or remov
 ing food. |
-| Zulfa Manager | Manager | Contributor | Floor (`$FLOOR`) | Lets them build and manage things in the floor without handing out badges. |
+| Zulfa Manager | Manager | Contributor | Floor (`$STOREROOM`) | Lets them build and manage things in the storage room without handing out badges. |

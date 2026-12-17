@@ -30,4 +30,4 @@ az role assignment create --assignee inspector.zulfa@$DOMAIN \
 az ad user create --display-name "Zulfa Manager" --user-principal-name manager.zulfa@$DOMAIN \
   --password "$PW" --force-change-password-next-sign-in true -o table
 az role assignment create --assignee manager.zulfa@$DOMAIN \
-  --role "Contributor" --scope $FLOOR -o table
+  --role "Contributor" --scope $STOREROOM -o table
